@@ -66,7 +66,7 @@ This is an early independent desktop implementation, not a production-ready serv
 
 ## Licensing
 
-The bundled HSQLDB library has its own license in `lib/HSQLDB-LICENSE.txt`. A license for the application source has not yet been selected. Do not assume that publishing the repository alone grants an open-source license.
+The bundled HSQLDB library has its own license in `lib/HSQLDB-LICENSE.txt`. The application source is licensed under the [MIT License](LICENSE). Third-party dependencies retain their own licenses.
 
 [Original German documentation](docs/README.de.md)
 
